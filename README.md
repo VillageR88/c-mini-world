@@ -29,8 +29,6 @@ cmake --build .
 * Executable will be in `build/Debug/mini_world.exe`.
 * Run it via terminal or double-click the `.exe`.
 
-Or simply open the `CMakeLists.txt` file in VSCode and click **Build** in the GUI.
-
 ## Future
 
 * GUI
