@@ -1,4 +1,3 @@
-#pragma once
 #include <iostream>
 #include "game/controller/Game.h"
 #include "config/Config.h"
@@ -27,5 +26,5 @@ int main(int argc, char **argv)
             render.draw_summary(turn_result);
             return 0;
         }
-      }
+    }
 }

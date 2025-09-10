@@ -1,4 +1,4 @@
-# Mini World (C/C++)
+# Mini World (C++)
 
 Turn-based 10x10 grid simulation. Bases produce units that move and fight.
 
@@ -11,7 +11,7 @@ Turn-based 10x10 grid simulation. Bases produce units that move and fight.
 
 ## Requirements
 
-* C/C++17+
+* C++17+
 * CMake
 
 ## Build & Run

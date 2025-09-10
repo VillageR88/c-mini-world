@@ -4,14 +4,15 @@
 Config::Config(int argc, char **argv) : draw_method_(parse_draw_method(argc, argv)) {};
 
 Config::DrawMethod Config::parse_draw_method(int argc, char **argv)
-
 {
+#if defined(MODE_GUI_WIN)
+    return DrawMethod::GUI;
+#endif
     for (int i = 1; i < argc; ++i)
     {
         std::string arg = argv[i];
         if (arg == "--gui")
-            // method = DrawMethod::GUI;  // TODO
-            return DrawMethod::CONSOLE; // PLACEHOLDER
+            return DrawMethod::CONSOLE;
     }
     return DrawMethod::CONSOLE;
 }
