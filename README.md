@@ -14,23 +14,24 @@ Turn-based 10x10 grid simulation. Bases produce units that move and fight.
 * C++17+
 * CMake
 
-## Build & Run
+## Build
 
 ```bash
 mkdir build && cd build
 cmake ..
-cmake --build .
-./mini_world
+cmake --build . --config Debug   # or: cmake --build .  (default is Debug)
+cmake --build . --config Release
 ```
 
-### Windows (VSCode / CMake)
+## Run
 
-* Open `CMakeLists.txt` in VSCode and click **Build**.
-* Executable will be in `build/Debug/mini_world.exe`.
-* Run it via terminal or double-click the `.exe`.
+```bash
+build/Debug/mini_world     # for Debug build
+build/Release/mini_world   # for Release build
+```
 
 ## Future
 
-* GUI
+* GUI improvements
 * Better mechanics
 * AI-driven units
